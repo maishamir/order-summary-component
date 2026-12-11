@@ -1,1 +1,10 @@
 @import "tailwindcss";
+@import "./colors.css";
+@import "./typography.css";
+
+/* breakpoints */
+@theme {
+    --breakpoint-sm: 23.4375rem;
+    --breakpoint-lg: 90rem;
+    
+}
